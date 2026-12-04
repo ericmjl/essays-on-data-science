@@ -7,7 +7,7 @@ I’m trying out a slightly different formatting;
 as always, though, I hope you find it useful.
 If you have feedback, [do send it my way][shortmail]!
 
-[shortmail]: http://shortmail.ericmjl.com/
+[shortmail]: https://shortmail.nonlinearlabs.ai/send/ericmjl
 
 ## Multi-Task Learning in the Wild
 
